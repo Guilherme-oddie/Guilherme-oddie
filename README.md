@@ -7,7 +7,7 @@ I build web applications and the APIs that support them. My strongest area is fr
 ### Work highlights
 
 - **CVC Corp** — Owned an internal back-office application and its BFF. I built and maintained both sides of the application and coordinated contributions when other engineers joined the work.
-- **Crewfair** — Led frontend development with Vue.js, contributed to backend features, and collaborated in English on planning and code reviews.
+- **Crewfare** — Led frontend development with Vue.js, contributed to backend features, and collaborated in English on planning and code reviews.
 
 ### Tech stack
 

@@ -4,10 +4,9 @@
 
 ## 👨‍💻 About Me
 
-I build web applications with React and TypeScript and work on the Node.js APIs that support them.
+I'm a software engineer with around six years of professional experience building web applications. I focus on frontend development with React, Vue.js, and TypeScript, and I also build REST APIs and backend-for-frontend services with Node.js.
 
-- **CVC Corp:** Owned an internal back-office application and its backend for frontend, maintaining both sides and coordinating contributions from other engineers.
-- **Crewfare:** Led frontend development with Vue.js, contributed to backend features, and collaborated in English on planning and code reviews.
+I've led frontend development, owned an internal application across the frontend and backend, and collaborated with remote teams in English on planning and code reviews.
 
 ## 🛠️ Tech Stack
 

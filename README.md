@@ -2,7 +2,7 @@
 
 **Frontend-focused software engineer · Around 6 years of experience · Brazil**
 
-**Bachelor's degree in Computer Science** · Universidade Presidente Antônio Carlos (UNIPAC), Brazil · 2020**
+**Bachelor's degree in Computer Science** · Universidade Presidente Antônio Carlos (UNIPAC), Brazil · 2020
 
 **[BluetoothCenter: Home Automation Using Bluetooth](https://doi.org/10.47573/aya.5379.2.157.2.2)** · Co-authored book chapter on Bluetooth-based home automation.
 

@@ -1,12 +1,18 @@
 # Hey, I'm Guilherme Romualdo 👋
 
-**Frontend-focused software engineer based in Brazil**
+**Frontend-focused software engineer · Around 6 years of experience · Brazil**
 
 ## 👨‍💻 About Me
 
-I'm a software engineer with around six years of professional experience building web applications. I focus on frontend development with React, Vue.js, and TypeScript, and I also build REST APIs and backend-for-frontend services with Node.js.
+I build web applications with React, Vue.js, and TypeScript, along with the Node.js APIs that support them. I've led frontend development, owned an internal application and its backend for frontend (BFF), and worked in English with international product, design, and QA teams.
 
-I've led frontend development, owned an internal application across the frontend and backend, and collaborated with remote teams in English on planning and code reviews.
+My work includes reusable UI components, accessible layouts, design systems, and automated testing.
+
+## 🎮 Featured Project
+
+**[Clutch Capture](https://github.com/Guilherme-oddie/clutch-capture)** is a Windows desktop app built with Electron and React. It saves Dota 2 and Counter-Strike 2 gameplay highlights as MP4s with system audio, microphone input, and an optional webcam.
+
+[Download for Windows](https://github.com/Guilherme-oddie/clutch-capture/releases) · [View source](https://github.com/Guilherme-oddie/clutch-capture)
 
 ## 🛠️ Tech Stack
 
@@ -30,6 +36,12 @@ I've led frontend development, owned an internal application across the frontend
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-263141?style=for-the-badge&logo=electron&logoColor=white)
 
-## 🎮 Featured Project
+## 🎓 Education & Publication
 
-**[Clutch Capture](https://github.com/Guilherme-oddie/clutch-capture)** is a Windows desktop app for recording gameplay highlights. I built it with Electron and React, with support for system audio, microphone, webcam, and an overlay.
+- **Bachelor's degree in Computer Science** · Universidade Presidente Antônio Carlos (UNIPAC), Brazil · 2020
+- **[BluetoothCenter: Home Automation Using Bluetooth](https://doi.org/10.47573/aya.5379.2.157.2.2)** · Co-authored book chapter on Bluetooth-based home automation.
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/guilherme-romualdo-290641152/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:romualdo.gui@gmail.com)
